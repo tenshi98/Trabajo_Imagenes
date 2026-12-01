@@ -10,11 +10,11 @@ Muchos de estos están en repositorios privados debido al contrato firmado con e
 - [Plataforma Gestión Modular](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/Plataforma%20Gesti%C3%B3n%20Modular)
 - [Plataforma Mantenlubric](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/Plataforma%20Mantenlubric)
 - [Plataforma Terrania](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/Plataforma%20Terrania)
-- [Plataforma SimpliVet](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/Plataforma%20SimpliVet)
 - [Plataforma Bienestar Inacap](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/Plataforma%20Bienestar%20Inacap)
 - [Plataforma coreEngine](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/Plataforma%20coreEngine)
 - [Plataforma Campañas](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/Plataforma%20Campa%C3%B1as)
 - [APP SOSClick](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/APP%20SOSClick)
+- [APP Frutihass](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/APP%20Frutihass)
 
 ### Inactivos
 Una lista de los proyectos que ya cumplieron con su función o que han sido abandonados con el tiempo, en muchos casos sólo mostraré las maquetas ya que no dispongo de capturas directas de los proyectos, otras sólo mostraré algunas imágenes random que tengo de los proyectos.
@@ -50,6 +50,7 @@ Una lista de los proyectos que ya cumplieron con su función o que han sido aban
 - [Plataforma Vendo mi Campo](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/Plataforma%20Vendo%20mi%20Campo)
 - [Plataforma Agropraxis](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/Plataforma%20Agropraxis)
 - [Plataforma Somos Teatro](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/Plataforma%20Somos%20Teatro)
+- [Plataforma SimpliVet](https://github.com/tenshi98/Trabajo_Imagenes/tree/main/Plataforma%20SimpliVet)
 
 ## Licencia 📄
 Este proyecto está bajo la Licencia GPL-3.0 license - ve el archivo [LICENSE](LICENSE) para detalles
